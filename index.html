@@ -1,0 +1,24 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="index.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>blackjack game</title>
+</head>
+<body>
+   <h1>Blackjack</h1>
+   <p id="message-el">Want to play a round?</p>
+   <p id="card-el">Cards:</p>
+   <p id="sum-el">Sum:</p>
+   <button type="button" onclick="startGame()" id="start-btn">NEW GAME</button> <br>
+   <button type="button" onclick="newCard()" id="new-card">NEW CARD</button>
+   <p id="player-el"></p>
+   <p id="instructions">Instructions: <br><br>
+    Out of all the 13 cards in deck;<br><br>
+    1-If you get a sum less than 21, you can draw a new card. <br><br>
+    2-If you get a sum of 21, you get a blackjack and win!<br><br>
+    3-If you get a sum over 21, you lose!
+</p>
+</body>
+<script src="index.js"></script>
+</html>
